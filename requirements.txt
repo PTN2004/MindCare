@@ -1,0 +1,13 @@
+langchain
+langchain_community
+langchain_core
+langchain-google-genai
+langchain_together
+langgraph
+langchain-huggingface
+faiss-cpu
+tqdm
+pypdf
+pillow
+
+sentence-transformers
